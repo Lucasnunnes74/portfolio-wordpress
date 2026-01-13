@@ -3,7 +3,7 @@
 
     <body <?php body_class(); ?>>
         <header>
-            <section class="top-bar">
+            <div class="top-bar">
                 <nav class="navbar navbar-expand-lg navbar-light fixed-top">
                     <div class="container">
                         <a class="navbar-brand logo" title="Logo do meu portfólio" href="#">
@@ -48,5 +48,5 @@
 
                     </div>
                 </nav>
-            </section>
+            </div>
         </header>

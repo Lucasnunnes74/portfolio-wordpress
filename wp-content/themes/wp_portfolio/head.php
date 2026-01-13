@@ -29,7 +29,7 @@
                                                     echo wp_strip_all_tags(get_the_excerpt());
                                                 }
                                                 ?>">
-    <meta property="og:image" content="https://lucas-santos-da-silva.com/og-image.png">
+    <meta property="og:image" content="https://lucassantos1766433219004.1842105.meusitehostgator.com.br/og-image.png">
     <meta property="og:url" content="<?php echo esc_url(get_permalink()); ?>">
     <meta property="og:type" content="website">
 

@@ -27,7 +27,11 @@
             <h2 class="fw-normal fs-6 text-center">Development by Lucas;</h2>
         </div>
         <div class="social">
-            <!-- URL DE CADA LOCAL -->
+            <div class="tooltip-container">
+                <img class="logo_ingles" src="<?php echo get_template_directory_uri(); ?>/assets/images/wizard.webp" alt="Wizard">
+                <span class="tooltip-text">Wizard - Nível de Inglês: Básico/Intermediário</span>
+            </div>
+            <!-- VARIÁVEIS DAS URLS -->
             <?php
             $urlLinkedIn = 'https://www.linkedin.com/in/lucas-santos-da-silva/';
             $urlLinkedIn = 'https://www.linkedin.com/in/lucas-santos-da-silva/';

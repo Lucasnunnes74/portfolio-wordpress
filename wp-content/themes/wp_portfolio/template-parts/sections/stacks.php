@@ -20,7 +20,7 @@
                                     $filename = basename($image);
                                 ?>
                                     <div class="col-4 text-center">
-                                        <img title="Stack" alt="Stack" src="<?php echo esc_url($url . $filename); ?>" class="img-fluid logo-carousel" alt="<?php echo esc_attr(pathinfo($filename, PATHINFO_FILENAME)); ?>">
+                                        <img title="Stack" src="<?php echo esc_url($url . $filename); ?>" class="img-fluid logo-carousel" alt="<?php echo esc_attr(pathinfo($filename, PATHINFO_FILENAME)); ?>">
                                     </div>
                                 <?php endforeach; ?>
                             </div>

@@ -62,3 +62,10 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 $('html, body').animate({ scrollTop: $(this).offset().top - 100 }, 'slow');
+
+document.addEventListener('DOMContentLoaded', function () {
+    const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    tooltipTriggerList.forEach(function (tooltipTriggerEl) {
+        new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+});
