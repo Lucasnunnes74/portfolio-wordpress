@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Disallow: /wp-login.php
+Disallow: /wp-register.php
+
+Disallow: /wp-includes/
+Disallow: /readme.html
+Disallow: /license.txt
+
+Allow: /wp-content/uploads/
+
+Sitemap: https://lucas-santos-da-silva.com/sitemap.xml

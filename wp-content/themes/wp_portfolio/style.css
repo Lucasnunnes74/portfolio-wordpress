@@ -1,0 +1,277 @@
+/*
+Theme Name: WP Portfólio
+Theme URI: https://lucassantos1766433219004.1842105.meusitehostgator.com.br/
+Author: Lucas Santos da Silva
+Author URI: https://github.com/Lucasnunnes74
+Description: This is a WordPress theme I created to display my portfolio.
+Requires at least: 6.7
+Tested up to: 6.9
+Requires PHP: 7.2
+Version: 1.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wp_portfolio
+Tags: portfolio
+*/
+/* BASE STYLES CSS */
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box
+}
+
+/* LARGURA DO SCROLL */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* FUNDO DO SCROLL */
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+    /* preto claro */
+}
+
+/* BARRA QUE DESLIZA  */
+::-webkit-scrollbar-thumb {
+    background-color: var(--secondary-color);
+    /* vermelho */
+    border-radius: 6px;
+}
+
+/* HOVER OPCIONAL */
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--secondary-color);
+}
+
+
+
+/*CUSTOMIZE THEME*/
+:root {
+    --primary-color: rgb(10, 10, 10);
+    --secondary-color: rgb(255, 0, 0);
+    --third-color: #2e1275;
+    --title-color: #bfb2b2;
+    --text-color: #bfb2b2;
+
+    /* FONTE */
+    --primary-font: 'Roboto', 'sans-serif';
+    ;
+    --secondary-font: ;
+
+    /* FONT-SIZE */
+    --title: 2.5rem;
+    /* h1 */
+    --subtitle1: 2rem;
+    /* h2 */
+    --subtitle2: 1.75rem;
+    /* h3 */
+    --subtitle3: 1.5rem;
+    /* h4 */
+    --text: 1rem;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media screen and (max-width: 768px) {
+    html {
+        font-size: 87.5%;
+        /* equivale a 14px */
+    }
+}
+
+body {
+    width: 100%;
+    margin: 0 auto;
+    background-color: black;
+    font-family: var(--primary-font);
+    text-decoration: none;
+    padding-top: 3em;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--primary-font);
+    color: var(--title-color);
+    margin: 1rem 0;
+}
+
+h1 {
+    font-size: var(--title);
+}
+
+h2 {
+    font-size: var(--subtitle1);
+}
+
+h3 {
+    font-size: var(--subtitle2);
+}
+
+p {
+    font-size: var(--text);
+    font-family: var(--primary-font);
+    line-height: 1.5;
+    margin: 1rem 0;
+    color: var(--text-color);
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+hr {
+    display: block;
+    margin: 1em 0;
+    height: 1px;
+    border-top: 1px solid #ccc;
+}
+
+li {
+    color: var(--text-color);
+}
+
+.primary-color {
+    color: var(--primary-color);
+}
+
+.secondary-color {
+    color: var(--secondary-color);
+}
+
+.third-color {
+    color: var(--third-color);
+}
+
+header {
+    width: 100%;
+    height: auto;
+    padding: 1em 0;
+}
+
+header .logo img {
+    width: 100%;
+    max-width: 100px;
+    height: 70px;
+    object-fit: contain;
+    filter: invert(.8);
+    transition: .5s;
+
+}
+
+header.scroll-top .navbar {
+    background: rgb(0 0 0 / 48%);
+    backdrop-filter: blur(3px);
+    border-radius: 15px;
+    box-shadow: 0 13px 32px rgb(207 207 207 / 15%);
+    transition: .5s;
+}
+
+header.scroll-top .logo img {
+    height: 30px;
+    transition: .5s;
+}
+
+header .nav-link {
+    color: var(--text-color);
+    transition: .5s;
+}
+
+header .nav-link:hover {
+    color: var(--text-color);
+    transform: translateY(-.3em);
+}
+
+
+header .btn-nav {
+    filter: invert(1);
+}
+
+.person-character {
+    width: 100%;
+    height: 400px;
+    object-fit: contain;
+}
+
+.logo-carousel {
+    width: 100%;
+    height: 70px;
+    object-fit: contain;
+    user-select: none;
+    pointer-events: none;
+}
+
+.social {
+    position: fixed;
+    right: 1em;
+    bottom: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social i {
+    font-size: 1.5em;
+    transition: .5s;
+}
+
+.social a:hover i {
+    transform: scale(1.1);
+}
+
+
+.card__image--person {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 3px solid var(--secondary-color);
+}
+
+.card__image--person img {
+    object-fit: cover;
+    object-position: bottom;
+    width: 100%;
+    height: 100%;
+}
+
+footer {
+    position: relative;
+    padding: 2em 0;
+}
+
+.line::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(128deg, rgba(46, 18, 117, 1) 0%, rgba(0, 0, 0, 1) 50%, rgba(255, 0, 0, 1) 100%);
+}
+
+footer .logo__footer {
+    height: 70px;
+    object-fit: contain;
+}
+
+footer .menu-footer li {
+    color: var(--text-color);
+    transition: .5s;
+}
+
+footer .menu-footer li:hover {
+
+    color: var(--text-color);
+    transform: translateY(-.3em);
+}
